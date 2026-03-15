@@ -1,0 +1,121 @@
+{
+  "base_point_cloud": "PointCloud And trajectory/example_site.pcd",
+  "trajectory_file": "PointCloud And trajectory/example_traj.txt",
+  "output_dir": "Scene Outputs",
+  "random_seed": 7,
+  "preview_max_points": 200000,
+  "objects": [
+    {
+      "name": "truck_entry",
+      "source": "PLY_Objects/Truck.PLY",
+      "scale": 0.0004,
+      "base_rotation_deg": {
+        "yaw": 0,
+        "pitch": 180,
+        "roll": -90
+      },
+      "pivot_mode": "bottom_center",
+      "noise_std": 0.01,
+      "color": [220, 110, 80],
+      "preview_max_points": 120000,
+      "placement": {
+        "anchor": "trajectory_start",
+        "offset": [0.0, -1.5, 0.0],
+        "align_to_trajectory": true,
+        "rotation_deg": {
+          "yaw": 15,
+          "pitch": 0,
+          "roll": 0
+        },
+        "snap_to_ground": true,
+        "ground_search_radius": 2.0,
+        "ground_percentile": 8.0,
+        "ground_offset": 0.0
+      }
+    },
+    {
+      "name": "worker_observer",
+      "source": "PLY_Objects/Worker_1.PLY",
+      "scale": 0.001,
+      "base_rotation_deg": {
+        "yaw": 0,
+        "pitch": 0,
+        "roll": 90
+      },
+      "pivot_mode": "bottom_center",
+      "noise_std": 0.003,
+      "color": [210, 70, 70],
+      "preview_max_points": 50000,
+      "placement": {
+        "anchor": "trajectory_fraction",
+        "fraction": 0.35,
+        "offset": [3.0, 1.2, 0.0],
+        "look_at": [25.0, -8.0, 0.5],
+        "rotation_deg": {
+          "yaw": 0,
+          "pitch": 0,
+          "roll": 0
+        },
+        "snap_to_ground": true,
+        "ground_search_radius": 0.9,
+        "ground_percentile": 5.0,
+        "ground_offset": 0.0
+      }
+    },
+    {
+      "name": "worker_fixed_position",
+      "source": "PLY_Objects/Worker_2.PLY",
+      "scale": 0.001,
+      "base_rotation_deg": {
+        "yaw": 0,
+        "pitch": 0,
+        "roll": 90
+      },
+      "pivot_mode": "bottom_center",
+      "noise_std": 0.002,
+      "color": [255, 190, 70],
+      "preview_max_points": 50000,
+      "placement": {
+        "anchor": "explicit",
+        "position": [14.0, -8.0, 0.0],
+        "look_at": [10.0, -2.0, 0.0],
+        "rotation_deg": {
+          "yaw": 0,
+          "pitch": 0,
+          "roll": 0
+        },
+        "snap_to_ground": true,
+        "ground_search_radius": 0.8,
+        "ground_percentile": 5.0,
+        "ground_offset": 0.0
+      }
+    },
+    {
+      "name": "conveyor_side",
+      "source": "PLY_Objects/Converyor.PLY",
+      "scale": 0.001,
+      "base_rotation_deg": {
+        "yaw": 0,
+        "pitch": 0,
+        "roll": 90
+      },
+      "pivot_mode": "bottom_center",
+      "noise_std": 0.01,
+      "color": [90, 150, 215],
+      "preview_max_points": 200000,
+      "placement": {
+        "anchor": "explicit",
+        "position": [28.0, -28.0, 0.0],
+        "rotation_deg": {
+          "yaw": -45,
+          "pitch": 0,
+          "roll": 0
+        },
+        "snap_to_ground": true,
+        "ground_search_radius": 2.0,
+        "ground_percentile": 5.0,
+        "ground_offset": 0.0
+      }
+    }
+  ]
+}
