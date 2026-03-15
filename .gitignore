@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Generated previews and scene exports
+Scene Outputs/
+PointCloud And trajectory/*.html
+PointCloud And trajectory/*.pcd
+PointCloud And trajectory/*.las
+PointCloud And trajectory/*.txt
+PointCloud And trajectory/*.png
+PLY_Objects/
+Converyor 2.PLY
+.vscode/
+
+# Raw source material not needed for the GitHub repo
+Raw_Solidwork Objects/
+*.zip

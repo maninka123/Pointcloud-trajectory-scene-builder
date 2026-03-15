@@ -1,0 +1,176 @@
+{
+  "base_point_cloud": "PointCloud And trajectory/2018-08-13_14-14-42_Cleaned.pcd",
+  "trajectory_file": "PointCloud And trajectory/2018-08-13_14-14-42_traj.txt",
+  "output_dir": "Scene Outputs",
+  "random_seed": 11,
+  "preview_max_points": 250000,
+  "objects": [
+    {
+      "name": "truck_at_start",
+      "source": "PLY_Objects/Truck.PLY",
+      "scale": 0.0004,
+      "base_rotation_deg": {
+        "yaw": 0,
+        "pitch": 180,
+        "roll": -90
+      },
+      "pivot_mode": "bottom_center",
+      "noise_std": 0.015,
+      "color": [222, 111, 74],
+      "preview_max_points": 500000,
+      "placement": {
+        "anchor": "trajectory_start",
+        "offset": [0, -1.5, 0.0],
+        "align_to_trajectory": true,
+        "rotation_deg": {
+          "yaw": 20,
+          "pitch": 0,
+          "roll": 0
+        },
+        "snap_to_ground": true,
+        "ground_search_radius": 2.0,
+        "ground_percentile": 8.0,
+        "ground_offset": 0.0
+      }
+    },
+    {
+      "name": "worker_start_watch",
+      "source": "PLY_Objects/Worker_1.PLY",
+      "scale": 1.0,
+      "base_rotation_deg": {
+        "yaw": 0,
+        "pitch": 0,
+        "roll": 90
+      },
+      "pivot_mode": "bottom_center",
+      "noise_std": 0.003,
+      "color": [205, 64, 64],
+      "preview_max_points": 15054,
+      "placement": {
+        "anchor": "trajectory_start",
+        "offset": [30, -33, 0.0],
+        "look_at": [8.0, -8.0, 0.7],
+        "rotation_deg": {
+          "yaw": 0,
+          "pitch": 0,
+          "roll": 0
+        },
+        "snap_to_ground": true,
+        "ground_search_radius": 0.8,
+        "ground_percentile": 5.0,
+        "ground_offset": 0.0
+      }
+    },
+    {
+      "name": "worker_mid_watch",
+      "source": "PLY_Objects/Worker_2.PLY",
+      "scale": 0.001,
+      "base_rotation_deg": {
+        "yaw": 0,
+        "pitch": 0,
+        "roll": 90
+      },
+      "pivot_mode": "bottom_center",
+      "noise_std": 0.004,
+      "color": [255, 189, 66],
+      "preview_max_points": 55000,
+      "placement": {
+        "anchor": "trajectory_fraction",
+        "fraction": 0.45,
+        "offset": [-2.4, 1.0, 0.0],
+        "look_at": [25.0, -24.0, -0.2],
+        "rotation_deg": {
+          "yaw": 0,
+          "pitch": 0,
+          "roll": 0
+        },
+        "snap_to_ground": true,
+        "ground_search_radius": 1.1,
+        "ground_percentile": 5.0,
+        "ground_offset": 0.0
+      }
+    },
+    {
+      "name": "worker_mid_watch_green",
+      "source": "PLY_Objects/Worker_2.PLY",
+      "scale": 0.001,
+      "base_rotation_deg": {
+        "yaw": 0,
+        "pitch": 0,
+        "roll": 90
+      },
+      "pivot_mode": "bottom_center",
+      "noise_std": 0.004,
+      "color": [64, 176, 92],
+      "preview_max_points": 55000,
+      "placement": {
+        "anchor": "explicit",
+        "position": [14.0, -8.0, 0.0],
+        "look_at": [0, 0, -0.2],
+        "rotation_deg": {
+          "yaw": 0,
+          "pitch": 0,
+          "roll": 0
+        },
+        "snap_to_ground": true,
+        "ground_search_radius": 1.1,
+        "ground_percentile": 5.0,
+        "ground_offset": 0.0
+      }
+    },
+    {
+      "name": "conveyor_side",
+      "source": "PLY_Objects/Converyor.PLY",
+      "scale": 0.001,
+      "base_rotation_deg": {
+        "yaw": 0,
+        "pitch": 0,
+        "roll": 90
+      },
+      "pivot_mode": "bottom_center",
+      "noise_std": 0.01,
+      "color": [87, 150, 214],
+      "preview_max_points": 1620000,
+      "placement": {
+        "anchor": "explicit",
+        "position": [28, -28.0, 0.0],
+        "rotation_deg": {
+          "yaw": -45,
+          "pitch": 0,
+          "roll": 0
+        },
+        "snap_to_ground": true,
+        "ground_search_radius": 2.0,
+        "ground_percentile": 5.0,
+        "ground_offset": 0.0
+      }
+    },
+    {
+      "name": "conveyor_side_extension",
+      "source": "PLY_Objects/Converyor.PLY",
+      "scale": 0.001,
+      "base_rotation_deg": {
+        "yaw": 0,
+        "pitch": 0,
+        "roll": 90
+      },
+      "pivot_mode": "bottom_center",
+      "noise_std": 0.01,
+      "color": [87, 150, 214],
+      "preview_max_points": 1620000,
+      "placement": {
+        "anchor": "explicit",
+        "position": [20.5, -20.5, 0.0],
+        "rotation_deg": {
+          "yaw": -45,
+          "pitch": 0,
+          "roll": 0
+        },
+        "snap_to_ground": true,
+        "ground_search_radius": 2.0,
+        "ground_percentile": 5.0,
+        "ground_offset": 0.0
+      }
+    }
+  ]
+}
